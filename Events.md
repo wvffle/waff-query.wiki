@@ -51,3 +51,14 @@ Triggers event on target.
 q('.logo').event('my-event')
 q('.logo').event(new MouseEvent('click'))
 ```
+
+#Element.observe()
+
+###Element.observe()
+Observes element changes and creates custom event `mutation`
+```js
+q('.logo').observe();
+q('.logo').on('mutation', function(m){
+  console.log('mutation:', m)
+})
+```
