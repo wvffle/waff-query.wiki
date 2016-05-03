@@ -13,3 +13,23 @@ Else returns current element textContext.
 
 If `html` is provided removes current html and creates new from string.
 Else returns current element innerHTML.
+
+#TextNode.set()
+
+###TextNode.set(text)
+* `text` - String to be set.
+
+Sets text of target.
+```js
+  var okay = text('okay')
+  okay.set('not '+okay.get())
+```
+
+#TextNode.get()
+
+###TextNode.get()
+Returns current text of target
+```js
+  var okay = text('okay')
+  okay.set('not '+okay.get())
+```
