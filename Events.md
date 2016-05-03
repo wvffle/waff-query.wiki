@@ -40,7 +40,6 @@ Removes listener from an event target. If `callback` is not provided - every lis
 q('.logo').off('click')
 q('.logo').off('mouseover', callback)
 ```
-```
 
 #EventTarget.event()
 
