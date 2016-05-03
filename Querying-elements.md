@@ -69,4 +69,4 @@ Same as `Element.query(selector)`
 ###Element.qq(selector)
 * `selector` - CSS selector to query element.
 
-Same as `query.all(selector)`
+Same as `Element.query.all(selector)`
