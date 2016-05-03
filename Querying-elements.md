@@ -22,6 +22,25 @@ For example:
   var logo = qq('.red', divs) // Finds every div that contains class `red` inside array of every `<div>`
 ```
 
+# Element.query()
+
+### Element.query(selector)
+* `selector` - CSS selector to query element's children.
+
+Finds first child that is matching `selector`. For example:
+```js
+var header = document.body.q('header'); // Finds first `<header>` inside `<body>`
+var nav = header.q('nav'); // Looksfor first `<nav>` inside `<header>`
+```
+
+### Element.query.all(selector)
+* `selector` - CSS selector to query element's children.
+
+Finds evety child that is matching `selector`. For example:
+```js
+var p = document.body.qq('p'); // Finds first `<p>` inside `<body>`
+```
+
 #q()
 
 ###q(selector, [root])
@@ -37,3 +56,17 @@ Same as `query(selector, [root])`
 * `root` - Optional. An instance of `NodeList`, or `Array`
 
 Same as `query.all(selector, [root])`
+
+#Element.q()
+
+###Element.q(selector)
+* `selector` - CSS selector to query element.
+
+Same as `Element.query(selector)`
+
+#Element.qq()
+
+###Element.qq(selector)
+* `selector` - CSS selector to query element.
+
+Same as `query.all(selector)`
