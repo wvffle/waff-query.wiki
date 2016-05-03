@@ -1,0 +1,15 @@
+#Element.text()
+
+###Element.text([text])
+* `text` - Text to use instead of whole element's html.
+
+If `text` is provided removes whole html and creates new `TextNode` inside element.
+Else returns current element textContext.
+
+#Element.html()
+
+###Element.html([html])
+* `html` - Html to use.
+
+If `html` is provided removes current html and creates new from string.
+Else returns current element innerHTML.
