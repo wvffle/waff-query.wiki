@@ -17,7 +17,7 @@ var red_div = element('.red')
 It's easier to use `TextNode`s if you want to change element's text more dynamically
 ```js
 var red_div = element('.red')
-red_div.append(text('I'm red!'))
+red_div.append(text('I\'m red!'))
 ```
 
 #e()
