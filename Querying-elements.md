@@ -11,12 +11,6 @@ For example:
   var logo = q('img.logo', header.children) // Finds `<img class='logo'>` inside array of headers children
 ```
 
-###q(selector, [root])
-* `selector` - CSS selector to query element.
-* `root` - Optional. An instance of `NodeList`, or `Array`
-
-Same as `query(selector, [root])`
-
 ###query.all(selector, [root])
 * `selector` - CSS selector to query elements.
 * `root` - Optional. An instance of `NodeList`, or `Array`
@@ -27,6 +21,16 @@ For example:
   var divs = qq('div'); // Looks for every `<div>` inside of entire html
   var logo = qq('.red', divs) // Finds every div that contains class `red` inside array of every `<div>`
 ```
+
+#q()
+
+###q(selector, [root])
+* `selector` - CSS selector to query element.
+* `root` - Optional. An instance of `NodeList`, or `Array`
+
+Same as `query(selector, [root])`
+
+#qq()
 
 ###qq(selector, [root])
 * `selector` - CSS selector to query element.
