@@ -1,4 +1,4 @@
-#Parsing selector string
+#parseSelector()
 
 ### parseSelector(selector)
 * `selector` - CSS selector to parse.
@@ -11,7 +11,7 @@ Parses selector to object. Example output:
   classList: [ 'red' ] // Array of classes. If classes were not provided returns empty array
 }
 ```
-
+#ps()
 
 ### ps(selector)
 * `selector` - CSS selector to parse.
